@@ -206,7 +206,7 @@ class Template extends TemplateBase {
 			if ($this->smarty->debugging) {
 				$this->smarty->getDebug()->end_template($this);
 				// debug output
-				$this->smarty->getDebug()->display_debug($this, true);
+//				$this->smarty->getDebug()->display_debug($this, true);
 			}
 			return '';
 		} else {

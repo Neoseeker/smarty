@@ -320,9 +320,9 @@ abstract class TemplateBase extends Data {
 	public function registerClass($class_name, $class_impl) {
 		$smarty = $this->getSmarty();
 		// test if exists
-		if (!class_exists($class_impl)) {
-			throw new Exception("Undefined class '$class_impl' in register template class");
-		}
+//		if (!class_exists($class_impl)) {
+//			throw new Exception("Undefined class '$class_impl' in register template class");
+//		}
 		// register the class
 		$smarty->registered_classes[$class_name] = $class_impl;
 		return $this;
